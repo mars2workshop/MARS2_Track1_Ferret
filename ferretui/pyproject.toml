@@ -14,7 +14,7 @@ classifiers = [
 ]
 dependencies = [
     "torch==2.2.0", "torchvision==0.16.2",
-    "transformers==4.39.0", "tokenizers==0.15.1", "sentencepiece==0.1.99", "shortuuid",
+    "transformers==4.53.0", "tokenizers==0.15.1", "sentencepiece==0.1.99", "shortuuid",
     "accelerate==0.27.2", "peft==0.4.0", "bitsandbytes==0.41.0",
     "pydantic<2,>=1", "markdown2[all]", "numpy", "scikit-learn==1.5.0",
     "gradio==4.31.3", "gradio_client==0.2.9",
