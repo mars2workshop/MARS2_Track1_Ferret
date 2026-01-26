@@ -21,7 +21,7 @@ dependencies = [
     "markdown2[all]==2.4.13",
     "numpy==1.26.4",
     "requests==2.31.0",
-    "sentencepiece==0.1.99",
+    "sentencepiece==0.2.1",
     "tokenizers==0.13.3",
     "torch==2.1.2",
     "torchvision==0.16.2",
